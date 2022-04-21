@@ -11,4 +11,5 @@ Internally a delimiter is used to separate the fields. following separator is cu
 ## Known limitations
 * Memory hungry step
 * Empty strings are inserted as NULL
+* No newline support in delimited fields (see Microsoft docs)
 
